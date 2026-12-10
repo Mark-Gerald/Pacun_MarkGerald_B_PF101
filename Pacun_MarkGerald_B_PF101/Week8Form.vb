@@ -651,7 +651,8 @@
     End Sub
 
     Private Sub ContinueButton_Click(sender As Object, e As EventArgs)
-        MessageBox.Show("Week 9 will be implemented in a future update.", "Week 9", MessageBoxButtons.OK, MessageBoxIcon.Information)
+        Dim week9Window As New Week9Form()
+        week9Window.Show()
     End Sub
 
     ' ==================================================

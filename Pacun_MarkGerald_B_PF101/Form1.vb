@@ -571,7 +571,7 @@
             "Working with .NET Framework and MDI",
             "Database Connection",
             "Developing Data Driven Application",
-            "Presentation",
+            "Presentation - Digital Online Store",
             "Final Examination",
             "Animation",
             "Data Driven"
@@ -738,10 +738,49 @@
                                             Dim week8Window As New Week8Form()
                                             week8Window.Show()
 
+                                        ElseIf lessonNumber = 9 Then
+
+                                            Dim week9Window As New Week9Form()
+                                            week9Window.Show()
+
+                                        ElseIf lessonNumber = 10 Then
+
+                                            Dim week10Window As New Week10Form()
+                                            week10Window.Show()
+
+                                        ElseIf lessonNumber = 11 Then
+
+                                            Dim week11Window As New Week11Form()
+                                            week11Window.Show()
+
+                                        ElseIf lessonNumber = 12 Then
+
+                                            Dim week12Window As New Week12Form()
+                                            week12Window.Show()
+
+                                        ElseIf lessonNumber = 13 Then
+
+                                            Dim week13Window As New Week13Form()
+                                            week13Window.Show()
+
+                                        ElseIf lessonNumber = 14 Then
+
+                                            Dim week14Window As New Week14Form()
+                                            week14Window.Show()
+
+                                        ElseIf lessonNumber = 15 Then
+
+                                            Dim week15Window As New Week15Form()
+                                            week15Window.Show()
+
                                         ElseIf lessonNumber = 16 Then
 
                                             ' Open the existing Level 1 Animation game.
                                             OpenAnimationLevel1(s, ev)
+
+                                        ElseIf lessonNumber = 17 Then
+
+                                            Week17MdiWorkspaceForm.Launch()
 
                                         Else
 
@@ -1564,6 +1603,37 @@
                             Dim w As New Week8Form()
                             w.Show()
 
+                        ElseIf lessonNumber = 9 Then
+                            Dim w As New Week9Form()
+                            w.Show()
+
+                        ElseIf lessonNumber = 10 Then
+                            Dim w As New Week10Form()
+                            w.Show()
+
+                        ElseIf lessonNumber = 11 Then
+                            Dim w As New Week11Form()
+                            w.Show()
+
+                        ElseIf lessonNumber = 12 Then
+                            Dim w As New Week12Form()
+                            w.Show()
+
+                        ElseIf lessonNumber = 13 Then
+                            Dim w As New Week13Form()
+                            w.Show()
+
+                        ElseIf lessonNumber = 14 Then
+                            Dim w As New Week14Form()
+                            w.Show()
+
+                        ElseIf lessonNumber = 15 Then
+                            Dim w As New Week15Form()
+                            w.Show()
+
+                        ElseIf lessonNumber = 17 Then
+                            Week17MdiWorkspaceForm.Launch()
+
                         Else
                             MessageBox.Show(
                                 "Lesson " & lessonNumber & " " &
@@ -1607,7 +1677,7 @@
         "Working with .NET Framework and MDI",
         "Database Connection",
         "Developing Data Driven Application",
-        "Presentation",
+        "Presentation - Digital Online Store",
         "Final Examination",
         "Animation",
         "Data Driven"

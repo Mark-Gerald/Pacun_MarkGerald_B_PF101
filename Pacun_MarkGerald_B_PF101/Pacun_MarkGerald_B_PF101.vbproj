@@ -48,11 +48,54 @@
     <OptionInfer>On</OptionInfer>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>..\packages\BouncyCastle.Cryptography.2.6.2\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Protobuf, Version=3.35.0.0, Culture=neutral, PublicKeyToken=a7d26565bac4d604, processorArchitecture=MSIL">
+      <HintPath>..\packages\Google.Protobuf.3.35.0\lib\net45\Google.Protobuf.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Compression.LZ4, Version=1.3.8.0, Culture=neutral, PublicKeyToken=2186fa9121ef231d, processorArchitecture=MSIL">
+      <HintPath>..\packages\K4os.Compression.LZ4.1.3.8\lib\net462\K4os.Compression.LZ4.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Compression.LZ4.Streams, Version=1.3.8.0, Culture=neutral, PublicKeyToken=2186fa9121ef231d, processorArchitecture=MSIL">
+      <HintPath>..\packages\K4os.Compression.LZ4.Streams.1.3.8\lib\net462\K4os.Compression.LZ4.Streams.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Hash.xxHash, Version=1.0.8.0, Culture=neutral, PublicKeyToken=32cd54395057cec3, processorArchitecture=MSIL">
+      <HintPath>..\packages\K4os.Hash.xxHash.1.0.8\lib\net462\K4os.Hash.xxHash.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data, Version=26.10.0.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <HintPath>..\packages\MySql.Data.26.10.0\lib\net462\MySql.Data.dll</HintPath>
+    </Reference>
     <Reference Include="PresentationCore" />
     <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.4.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.6.0\lib\net462\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Configuration.ConfigurationManager, Version=10.0.0.8, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Configuration.ConfigurationManager.10.0.8\lib\net462\System.Configuration.ConfigurationManager.dll</HintPath>
+    </Reference>
     <Reference Include="System.Data" />
     <Reference Include="System.Deployment" />
     <Reference Include="System.Drawing" />
+    <Reference Include="System.IO.Pipelines, Version=5.0.0.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.Pipelines.5.0.2\lib\net461\System.IO.Pipelines.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.2.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.6.0\lib\net462\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.5.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.6.0\lib\net462\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.1.0\lib\net462\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions" />
     <Reference Include="System.Windows.Forms" />
     <Reference Include="System.Xml" />
     <Reference Include="System.Core" />
@@ -60,6 +103,9 @@
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="System.Net.Http" />
     <Reference Include="WindowsBase" />
+    <Reference Include="ZstdSharp, Version=0.8.8.0, Culture=neutral, PublicKeyToken=8d151af33a4ad5cf, processorArchitecture=MSIL">
+      <HintPath>..\packages\ZstdSharp.Port.0.8.8\lib\net462\ZstdSharp.dll</HintPath>
+    </Reference>
   </ItemGroup>
   <ItemGroup>
     <Import Include="Microsoft.VisualBasic" />
@@ -85,6 +131,9 @@
     </Compile>
     <Compile Include="BankAccount.vb">
       <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CampusCartStoreControl.vb">
+      <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="CannonBallAssets.vb" />
     <Compile Include="CannonBallEngine.vb" />
@@ -171,6 +220,22 @@
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Level2ScenePanel.vb" />
+    <Compile Include="LibraryBooksForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LibraryBorrowReturnForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LibraryDatabaseHelper.vb" />
+    <Compile Include="LibraryHistoryForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LibraryMembersForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LibraryUi.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="My Project\AssemblyInfo.vb" />
     <Compile Include="My Project\Application.Designer.vb">
       <AutoGen>True</AutoGen>
@@ -200,6 +265,16 @@
     <Compile Include="SpritePanel.vb">
       <SubType>Component</SubType>
     </Compile>
+    <Compile Include="StoreDatabaseHelper.Designer.vb">
+      <DependentUpon>StoreDatabaseHelper.vb</DependentUpon>
+    </Compile>
+    <Compile Include="StoreDatabaseHelper.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StoreModels.Designer.vb">
+      <DependentUpon>StoreModels.vb</DependentUpon>
+    </Compile>
+    <Compile Include="StoreModels.vb" />
     <Compile Include="Student.Designer.vb">
       <DependentUpon>Student.vb</DependentUpon>
     </Compile>
@@ -210,6 +285,84 @@
       <DependentUpon>VehicleSystem.vb</DependentUpon>
     </Compile>
     <Compile Include="VehicleSystem.vb" />
+    <Compile Include="Week10Form.Designer.vb">
+      <DependentUpon>Week10Form.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Week10Form.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Week11Form.Designer.vb">
+      <DependentUpon>Week11Form.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Week11Form.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Week11MdiDocumentForm.Designer.vb">
+      <DependentUpon>Week11MdiDocumentForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Week11MdiDocumentForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Week11MdiWorkspaceForm.Designer.vb">
+      <DependentUpon>Week11MdiWorkspaceForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Week11MdiWorkspaceForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Week12CrudForm.Designer.vb">
+      <DependentUpon>Week12CrudForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Week12CrudForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Week12Form.Designer.vb">
+      <DependentUpon>Week12Form.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Week12Form.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Week12MdiWorkspaceForm.Designer.vb">
+      <DependentUpon>Week12MdiWorkspaceForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Week12MdiWorkspaceForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Week13DataDashboardForm.Designer.vb">
+      <DependentUpon>Week13DataDashboardForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Week13DataDashboardForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Week13Form.Designer.vb">
+      <DependentUpon>Week13Form.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Week13Form.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Week13MdiWorkspaceForm.Designer.vb">
+      <DependentUpon>Week13MdiWorkspaceForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Week13MdiWorkspaceForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Week14Form.Designer.vb">
+      <DependentUpon>Week14Form.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Week14Form.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Week15Form.Designer.vb">
+      <DependentUpon>Week15Form.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Week15Form.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Week17MdiWorkspaceForm.Designer.vb">
+      <DependentUpon>Week17MdiWorkspaceForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Week17MdiWorkspaceForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Week2ClassesAndObjectsForm.Designer.vb">
       <DependentUpon>Week2ClassesAndObjectsForm.vb</DependentUpon>
     </Compile>
@@ -276,6 +429,12 @@
     <Compile Include="Week8Form.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="Week9Form.Designer.vb">
+      <DependentUpon>Week9Form.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Week9Form.vb">
+      <SubType>Form</SubType>
+    </Compile>
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="Form1.resx">
@@ -299,6 +458,7 @@
       <LastGenOutput>Settings.Designer.vb</LastGenOutput>
     </None>
     <None Include="App.config" />
+    <None Include="packages.config" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="Assets\Audio\Music\Cannon_Ball_Game_Menu_Music.mp3">
@@ -490,6 +650,54 @@
     <Content Include="Assets\enviroment\walls_side_top_far.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Assets\StoreProducts\bond_paper_a4.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\StoreProducts\charging_cable.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\StoreProducts\compact_keyboard.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\StoreProducts\desk_organizer.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\StoreProducts\document_folders.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\StoreProducts\gel_pen_set.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\StoreProducts\headphones.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\StoreProducts\highlighter_set.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\StoreProducts\laptop_sleeve.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\StoreProducts\notebook_a5.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\StoreProducts\phone_stand.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\StoreProducts\sticky_notes.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\StoreProducts\student_backpack.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\StoreProducts\usb_flash_drive.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\StoreProducts\weekly_planner.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\StoreProducts\wireless_mouse.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="Assets\tilesets\Blocks.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
@@ -526,6 +734,7 @@
     <Content Include="Assets\tilesets\wood_env.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <Content Include="Database\student_management_db.sql" />
     <Content Include="LessonContent\Lesson01_Orientation\Presentation\orientation_page_01.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
@@ -992,6 +1201,177 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="LessonContent\Week08_WorkingWithControlsAndProperties\Slides\week08_slide_37.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week10_DebuggingAndTracing\Slides\week10_slide_01.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week10_DebuggingAndTracing\Slides\week10_slide_02.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week10_DebuggingAndTracing\Slides\week10_slide_03.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week10_DebuggingAndTracing\Slides\week10_slide_04.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week10_DebuggingAndTracing\Slides\week10_slide_05.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week10_DebuggingAndTracing\Slides\week10_slide_06.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week10_DebuggingAndTracing\Slides\week10_slide_07.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week10_DebuggingAndTracing\Slides\week10_slide_08.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week10_DebuggingAndTracing\Slides\week10_slide_09.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week10_DebuggingAndTracing\Slides\week10_slide_10.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week10_DebuggingAndTracing\Slides\week10_slide_11.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week10_DebuggingAndTracing\Slides\week10_slide_12.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week10_DebuggingAndTracing\Slides\week10_slide_13.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week10_DebuggingAndTracing\Slides\week10_slide_14.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week10_DebuggingAndTracing\Slides\week10_slide_15.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week10_DebuggingAndTracing\Slides\week10_slide_16.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week10_DebuggingAndTracing\Slides\week10_slide_17.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week10_DebuggingAndTracing\Slides\week10_slide_18.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week10_DebuggingAndTracing\Slides\week10_slide_19.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week11_WorkingWithNetFrameworkAndMDI\Slides\week11_slide_01.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week11_WorkingWithNetFrameworkAndMDI\Slides\week11_slide_02.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week11_WorkingWithNetFrameworkAndMDI\Slides\week11_slide_03.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week11_WorkingWithNetFrameworkAndMDI\Slides\week11_slide_04.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week11_WorkingWithNetFrameworkAndMDI\Slides\week11_slide_05.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week11_WorkingWithNetFrameworkAndMDI\Slides\week11_slide_06.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week11_WorkingWithNetFrameworkAndMDI\Slides\week11_slide_07.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week11_WorkingWithNetFrameworkAndMDI\Slides\week11_slide_08.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week11_WorkingWithNetFrameworkAndMDI\Slides\week11_slide_09.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week11_WorkingWithNetFrameworkAndMDI\Slides\week11_slide_10.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week11_WorkingWithNetFrameworkAndMDI\Slides\week11_slide_11.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week11_WorkingWithNetFrameworkAndMDI\Slides\week11_slide_12.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week11_WorkingWithNetFrameworkAndMDI\Slides\week11_slide_13.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week11_WorkingWithNetFrameworkAndMDI\Slides\week11_slide_14.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week11_WorkingWithNetFrameworkAndMDI\Slides\week11_slide_15.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week11_WorkingWithNetFrameworkAndMDI\Slides\week11_slide_16.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week11_WorkingWithNetFrameworkAndMDI\Slides\week11_slide_17.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week12_DatabaseConnection\Slides\week12_slide_01.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week12_DatabaseConnection\Slides\week12_slide_02.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week12_DatabaseConnection\Slides\week12_slide_03.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week12_DatabaseConnection\Slides\week12_slide_04.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week12_DatabaseConnection\Slides\week12_slide_05.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week12_DatabaseConnection\Slides\week12_slide_06.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week12_DatabaseConnection\Slides\week12_slide_07.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week13_DataDrivenApplications\Slides\week13_slide_01.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week13_DataDrivenApplications\Slides\week13_slide_02.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week13_DataDrivenApplications\Slides\week13_slide_03.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week13_DataDrivenApplications\Slides\week13_slide_04.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week13_DataDrivenApplications\Slides\week13_slide_05.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week13_DataDrivenApplications\Slides\week13_slide_06.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week13_DataDrivenApplications\Slides\week13_slide_07.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week13_DataDrivenApplications\Slides\week13_slide_08.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week13_DataDrivenApplications\Slides\week13_slide_09.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week13_DataDrivenApplications\Slides\week13_slide_10.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week13_DataDrivenApplications\Slides\week13_slide_11.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week13_DataDrivenApplications\Slides\week13_slide_12.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week13_DataDrivenApplications\Slides\week13_slide_13.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LessonContent\Week13_DataDrivenApplications\Slides\week13_slide_14.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
   </ItemGroup>
